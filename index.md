@@ -4,11 +4,11 @@ layout: default
 
 Hi! I'm Isaac.
 
-I'm not really sure what to do with this blog yet but I want to share more about the stuff I'm learning while also practising writing as a skill. I promise not to use AI to write my stuff -- after all, how am I supposed to practise writing if AI does it for me?? XD
+I want to share my interests and my current projects on this blog as a way to put myself out there. I also want to practise writing as I hope it will [improve my thought process](https://paulgraham.com/words.html), especially in this AI age - so trust that there will be no AI written prose here (although some short-term code may be a different story). I'm interested in a variety of things, but am currently doing #androidapps #secureblue #passkeys.
 
-I'm also kinda practising Markdown so please forgive any formatting mistakes.
+I'm also kinda new to Markdown so please forgive any formatting mistakes.
 
-Thank you!
+Thank you and hope you enjoy reading!
 
 # Posts
 
